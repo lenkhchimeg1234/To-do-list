@@ -1,0 +1,72 @@
+#root {
+  margin: 0 auto;
+  text-align: center;
+  border-radius: 6px;
+  background: #fff;
+  box-shadow: 0 0 12px 0 rgba(0, 0, 0, 0.16);
+  padding: 24px 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 600px;
+  height: auto;
+  color: black;
+  box-sizing: border-box;
+  gap: 15px;
+}
+.div {
+  display: flex;
+  gap: 12px;
+}
+.input {
+  background-color: rgb(247, 247, 247);
+  color: black;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  transition: border-color 0.25s;
+  box-sizing: border-box;
+}
+.text {
+  font-size: 15px;
+  color: grey;
+  font-weight: 200;
+}
+.text a {
+  text-decoration: none;
+}
+.check {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: space-between;
+  box-sizing: border-box;
+  width: 400px;
+  padding: 0 10px;
+}
+.delete {
+  background-color: #efdddd;
+  color: red;
+  border-radius: 4px;
+  font-size: 15px;
+  /* display: none; */
+}
+.textwidth {
+  width: 295px;
+  box-sizing: border-box;
+  display: flex;
+  gap: 12px;
+}
+.check:hover ~ .delete {
+  /* display: block !important; */
+  color: black;
+}
+
+.clear {
+  color: red;
+  font-size: 15px;
+}
